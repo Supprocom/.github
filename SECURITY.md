@@ -4,4 +4,4 @@ Report security vulnerabilities in Supprocom projects privately to **vulnerabili
 public issue, discussion or pull request for a vulnerability.
 
 The full policy, including what happens after you report and which versions are supported, is at
-https://supprocom.github.io/security/.
+https://supprocom.mkn8rn.com/security/.
